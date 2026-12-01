@@ -1,0 +1,13 @@
+{
+  "id": "P001",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "values",
+  "reason": "Je la téléchargerais sûrement pour le coloriage gratuit du jour, mais je ne paierais pas un pack. Quand je veux soutenir un artiste, j'achète un print ou je donne sur Ko-fi, et là au moins tout l'argent va directement à lui.",
+  "objection": "La moitié du revenu net pour l'artiste, ça veut dire combien vraiment, genre 1 € ? Et puis colorier son dessin avec des numéros, c'est pas pareil que d'avoir son œuvre sur mon mur. Et je connais aucun des artistes pour l'instant.",
+  "would_change_my_mind": "Si un illustrateur que je suis déjà sur Insta ou TikTok sortait un pack et en parlait lui-même, je l'achèterais pour le soutenir.",
+  "price_too_cheap": 0.99,
+  "price_cheap": 1.49,
+  "price_expensive": 2.99,
+  "price_too_expensive": 4.99
+}

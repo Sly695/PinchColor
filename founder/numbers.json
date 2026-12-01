@@ -1,0 +1,71 @@
+{
+  "business": "Toile, app de coloriage par numéros, packs d'artistes à l'unité",
+  "unit": "pack",
+  "price": 2.49,
+  "variable": [
+    {
+      "label": "Commission store 15 % du prix HT (programme petites entreprises Apple / Google) [source publique, à vérifier]",
+      "cost": 0.37
+    },
+    {
+      "label": "Part artiste : 50 % du net après commission (2,49 - 0,37) [règle du projet]",
+      "cost": 1.06
+    },
+    {
+      "label": "Hébergement / téléchargement du pack [estimation]",
+      "cost": 0.01
+    },
+    {
+      "label": "Contribution diffuseur artistes-auteurs, ~1,1 % de la part artiste [à confirmer, Urssaf]",
+      "cost": 0.01
+    }
+  ],
+  "fixed_monthly": [
+    {
+      "label": "Apple Developer Program, 99 $/an ramené au mois [source publique]",
+      "cost": 8
+    },
+    {
+      "label": "Nom de domaine + page web + e-mail [estimation]",
+      "cost": 5
+    },
+    {
+      "label": "Build et mises à jour (Expo EAS, offre gratuite en v1) [estimation]",
+      "cost": 0
+    },
+    {
+      "label": "Rémunération de la fondatrice (non payée en v1) [hypothèse : 0, voir note CFO]",
+      "cost": 0
+    }
+  ],
+  "startup": [
+    {
+      "label": "Compte Google Play, 25 $ une fois [source publique]",
+      "cost": 23
+    },
+    {
+      "label": "Test de lancement : page de préinscription + petite pub ciblée [estimation]",
+      "cost": 150
+    },
+    {
+      "label": "Conseil pour le contrat type artiste (forfait juriste) [estimation]",
+      "cost": 300
+    }
+  ],
+  "days_per_month": 30,
+  "plan_per_day": 3,
+  "ramp_per_day": [
+    0.5,
+    1,
+    1.5,
+    2,
+    2,
+    2.5,
+    2.5,
+    3,
+    3,
+    3,
+    3,
+    3
+  ]
+}

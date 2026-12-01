@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Sorties de tests (régénérées par les tests)
+tests/output/
+
+# Lot Kisokaido : 249 Mo de sorties du pipeline, régénérables, hors app
+samples/kisokaido/
+
+# Node (l'app a aussi son propre .gitignore)
+node_modules/
+
+# Divers
+.DS_Store
+.env*

@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "C'est une illustratrice que je suis déjà, et à 1,99 € ça me coûte moins qu'un sticker. Je l'achète surtout pour la soutenir, et le fond d'écran HD et l'exclu me suffisent même si je colorie pas tout.",
+  "objection": "Je me connais : je vais faire la gratuite, peut-être deux ou trois du pack, puis l'app va dormir dans mon téléphone. Et 1 € pour elle, c'est peu comparé à un Ko-fi direct.",
+  "would_change_my_mind": "Si la première œuvre gratuite me saoule ou se révèle trop longue en facile, je n'achète pas, je lui donne plutôt directement sur Ko-fi.",
+  "price_too_cheap": 0.49,
+  "price_cheap": 1.49,
+  "price_expensive": 3.99,
+  "price_too_expensive": 6
+}

@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "PinchColor",
+    "slug": "pinchcolor",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFDECE",
+          "image": "./assets/splash/logo.png",
+          "imageWidth": 260,
+          "resizeMode": "contain",
+          "ios": {
+            "image": "./assets/splash/splash-ios.png",
+            "resizeMode": "contain",
+            "enableFullScreenImage_legacy": true,
+            "backgroundColor": "#FFDECE"
+          },
+          "android": {
+            "image": "./assets/splash/logo.png",
+            "imageWidth": 260,
+            "resizeMode": "contain",
+            "backgroundColor": "#FFDECE"
+          }
+        }
+      ],
+      "expo-audio",
+      "expo-font"
+    ],
+    "scheme": "pinchcolor"
+  }
+}

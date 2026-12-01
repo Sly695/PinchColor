@@ -1,0 +1,13 @@
+{
+  "id": "P020",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Sans pub et sans compte, ça me plaît vraiment, je l'installerais pour le trajet en bus. Mais un coloriage gratuit par jour, ça me suffit pour mes 10 minutes de transport, et je ne paie jamais dans les applis, alors le premier mois je resterais sur le gratuit.",
+  "objection": "Pourquoi payer 2,99 € alors que j'en ai déjà un gratuit chaque jour ? Et je me méfie : les applis « sans pub » finissent souvent par en mettre, ou par pousser un abonnement.",
+  "would_change_my_mind": "Qu'après quelques semaines on me laisse sans rien de nouveau à colorier un jour où j'en ai envie, ou qu'un pack tombe sur un thème qui me plaît vraiment (vitraux, chats) : là je pourrais craquer une fois, parce que c'est un achat unique et pas un abonnement.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.49,
+  "price_expensive": 2.99,
+  "price_too_expensive": 4.99
+}

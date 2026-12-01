@@ -1,0 +1,13 @@
+{
+  "id": "P019",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Je la téléchargerais sûrement parce que c'est gratuit et sans pub, mais je me connais : je colorie deux soirs et j'oublie l'app. Le coloriage gratuit du jour me suffit largement, je n'ai aucune raison de payer un pack.",
+  "objection": "Je vais m'en lasser au bout de deux jours, et je ne connais pas les artistes du catalogue. Quand je veux soutenir quelqu'un, je passe par son Ko-fi ou j'achète un sticker.",
+  "would_change_my_mind": "Qu'un illustrateur que je suis déjà sur Instagram ou TikTok sorte un pack dans l'app et en parle. Là, j'achète pour le soutenir.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.49,
+  "price_expensive": 3.99,
+  "price_too_expensive": 6
+}

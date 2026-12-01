@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Sans pub et sans abonnement, ça me plaît, je la téléchargerais sûrement. Mais je me connais : je fais le coloriage gratuit du jour pendant deux ou trois jours, puis j'oublie l'app. Je ne vais pas payer un pack avant de savoir si je tiens plus d'une semaine.",
+  "objection": "Je vais m'en lasser au bout de deux jours. Et avec un coloriage gratuit par jour, j'ai déjà largement de quoi faire, donc je ne vois pas pourquoi je paierais.",
+  "would_change_my_mind": "Tomber sur un pack d'un artiste que je suis déjà et que j'adore. Là, je l'achèterais pour le soutenir, même sans être sûr de tout colorier.",
+  "price_too_cheap": 0.99,
+  "price_cheap": 1.99,
+  "price_expensive": 3.99,
+  "price_too_expensive": 5.99
+}

@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "price",
+  "reason": "Sans pub et avec de grosses cases faciles pour mes yeux, je la téléchargerais sûrement. Mais un coloriage gratuit par jour me suffit pour mes dix minutes en attendant les enfants, alors je ne vois pas pourquoi je paierais.",
+  "objection": "Happy Color est gratuit avec des milliers d'images. Ici, 70 cases maximum, c'est fini en cinq minutes, et 2,99 € pour 15 coloriages, ça part vite.",
+  "would_change_my_mind": "Si après quelques semaines je m'ennuyais du coloriage du jour et que le pack contenait un thème que j'adore, je pourrais craquer une fois.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1,
+  "price_expensive": 2.99,
+  "price_too_expensive": 5
+}

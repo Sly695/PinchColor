@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Sans pub et sans compte, je la télécharge direct, mais je vais faire le coloriage gratuit du jour et les estampes, et je me connais : au bout de deux jours je décroche. Je vais pas payer un pack tant que le gratuit me suffit et que je sais pas si je vais tenir.",
+  "objection": "Je vais m'en lasser vite, et 2,99 € pour 10 coloriages d'un artiste que je connais pas, alors que j'ai un coloriage gratuit tous les jours, c'est pas évident comme rapport quantité/prix.",
+  "would_change_my_mind": "Une promo ou un premier pack à 0,99 € d'un artiste que je suis déjà sur Insta, avec un rendu fini assez beau pour le partager en story.",
+  "price_too_cheap": 0.49,
+  "price_cheap": 0.99,
+  "price_expensive": 2.49,
+  "price_too_expensive": 3.99
+}

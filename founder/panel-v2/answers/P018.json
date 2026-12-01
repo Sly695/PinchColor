@@ -1,0 +1,13 @@
+{
+  "id": "P018",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "C'est une artiste que je suis déjà et c'est elle qui le poste. À 1,99 €, c'est moins cher qu'un sticker à Japan Expo, donc si la première œuvre gratuite me plaît, je prends le pack surtout pour la soutenir. Mais je n'achèterai pas d'autres packs tant que je ne serai pas sûre de vraiment colorier dessus.",
+  "objection": "Honnêtement, je ne suis pas sûre de colorier 10 images. Happy Color est gratuit, et si c'est juste pour la soutenir, 1 € pour elle, c'est moins que ce que je lui donne sur Ko-fi. J'ai peur que l'appli finisse oubliée sur mon téléphone après deux coloriages.",
+  "would_change_my_mind": "Si la première œuvre gratuite est pénible à colorier (cases minuscules, bugs) ou si le rendu ne ressemble pas vraiment à son style, je n'achète pas.",
+  "price_too_cheap": 0.49,
+  "price_cheap": 1.49,
+  "price_expensive": 3.99,
+  "price_too_expensive": 6.99
+}

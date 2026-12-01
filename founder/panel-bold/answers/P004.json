@@ -1,0 +1,13 @@
+{
+  "id": "P004",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Un coloriage gratuit par jour, ça me suffit largement pour le trajet en transports. Je l'installerais peut-être, mais je ne vois pas pourquoi je paierais un pack le premier mois alors que le gratuit couvre déjà mon usage.",
+  "objection": "J'ai déjà vu trop d'apps « sans pub » qui finissent par en mettre ou par passer à l'abonnement une fois qu'elles ont des utilisateurs. Je ne mets pas d'argent tant que je n'ai pas vu qu'elle tient sa promesse sur la durée.",
+  "would_change_my_mind": "Que le gratuit quotidien me lasse au bout de quelques semaines et qu'un pack me plaise vraiment (par exemple des vitraux ou des scènes cosy), toujours sans pub ni abonnement après plusieurs mois d'usage.",
+  "price_too_cheap": 0.49,
+  "price_cheap": 0.99,
+  "price_expensive": 2.99,
+  "price_too_expensive": 4.99
+}

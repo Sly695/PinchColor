@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Les grosses cases sans zoom, c'est exactement ce qui me manque, je l'installerais sans hésiter pour patienter devant l'activité des enfants. Mais je ne paie jamais dans les applis, et un coloriage gratuit par jour me suffit largement pour 10 minutes d'attente.",
+  "objection": "Avec un coloriage gratuit chaque jour, je ne vois pas pourquoi j'irais payer un pack. Et je ne sais pas si les dessins vont me plaire au bout de deux semaines.",
+  "would_change_my_mind": "Si je finis le gratuit du jour et que j'en veux un autre, et qu'un pack sur un thème qui me plaît vraiment est en promo à 0,99 €, je pourrais craquer une fois.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 0.99,
+  "price_expensive": 1.99,
+  "price_too_expensive": 3.5
+}

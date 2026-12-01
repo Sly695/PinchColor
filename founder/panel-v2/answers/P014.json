@@ -1,0 +1,13 @@
+{
+  "id": "P014",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "C'est elle qui le poste en story, la première est gratuite et j'ai une heure de métro par jour à tuer : si la gratuite me plaît, 1,99 € pour la soutenir c'est moins qu'un sticker, je le prends sans trop réfléchir.",
+  "objection": "Elle touche à peine 1 €, autant lui donner 3 € sur Ko-fi directement. Et j'ai peur qu'après le premier pack l'app se mette à me relancer en notifs pour acheter le suivant.",
+  "would_change_my_mind": "Si la gratuite est galère sur téléphone (cases minuscules, numéros illisibles dans le métro), je désinstalle avant d'acheter quoi que ce soit.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.99,
+  "price_expensive": 3.99,
+  "price_too_expensive": 6
+}

@@ -1,0 +1,95 @@
+{
+ "n": 20,
+ "seed": 621932,
+ "customer": {
+  "business": "Toile, app mobile de coloriage par numéros sans pub, illustrations d'artistes indépendants en style animé",
+  "target": "Jeunes adultes francophones de 18 à 35 ans, fans d'animé, de manga et d'illustration, qui ont déjà un jeu ou une app de détente sur leur téléphone (revenus annuels exprimés en euros)",
+  "where": "France, Belgique, Suisse romande, Québec ; sur smartphone",
+  "age": [
+   18,
+   35
+  ],
+  "segments": [
+   {
+    "name": "Étudiant·e ou alternant·e",
+    "share": 0.4,
+    "income": [
+     5000,
+     18000
+    ]
+   },
+   {
+    "name": "Jeune actif·ve",
+    "share": 0.4,
+    "income": [
+     20000,
+     36000
+    ]
+   },
+   {
+    "name": "Actif·ve installé·e",
+    "share": 0.2,
+    "income": [
+     34000,
+     60000
+    ]
+   }
+  ],
+  "behaviours": [
+   {
+    "name": "Joueur·se gratuit pur",
+    "share": 0.25,
+    "how": "Télécharge beaucoup d'apps gratuites, supporte la pub, n'a jamais fait d'achat intégré ou presque."
+   },
+   {
+    "name": "Fan d'artistes",
+    "share": 0.15,
+    "how": "Suit des illustrateurs sur Instagram et TikTok, achète parfois un print, un sticker ou soutient sur Ko-fi."
+   },
+   {
+    "name": "Collectionneur·se",
+    "share": 0.12,
+    "how": "Achète des goodies, artbooks et éditions limitées de ses séries et artistes préférés."
+   },
+   {
+    "name": "Détente du soir",
+    "share": 0.15,
+    "how": "Cherche une activité calme sur téléphone avant de dormir ou dans les transports, sans prise de tête."
+   },
+   {
+    "name": "Fatigue des abonnements",
+    "share": 0.1,
+    "how": "Paie déjà Crunchyroll, Spotify ou Netflix et refuse tout nouvel abonnement, préfère payer une fois."
+   },
+   {
+    "name": "Chasseur·se de bons plans",
+    "share": 0.11,
+    "how": "Attend les promos, compare, ne paie que si le rapport quantité/prix est évident."
+   },
+   {
+    "name": "Dessine elle-même",
+    "share": 0.12,
+    "how": "Dessine ou colorie en amateur, regarde le trait et la qualité avant tout."
+   }
+  ],
+  "objections": [
+   "Happy Color et les autres sont gratuits, pourquoi payer ?",
+   "Je ne connais pas ces artistes, mes persos préférés ne sont pas dedans",
+   "2,99 € pour quelques coloriages, c'est cher pour ce que c'est",
+   "Je vais m'en lasser au bout de deux jours",
+   "Encore une app qui finira par me harceler pour payer",
+   "Je préfère soutenir un artiste directement, en achetant un print",
+   "Sur un petit écran, les cases minuscules c'est pénible"
+  ],
+  "habits": [
+   "tu prends le métro ou le RER une heure par jour",
+   "tu regardes un épisode d'animé presque tous les soirs",
+   "tu scrolles TikTok et Instagram avant de dormir",
+   "tu vas à Japan Expo ou à une convention une fois par an",
+   "tu joues déjà à un gacha ou à un jeu mobile gratuit",
+   "tu partages tes dessins ou tes trouvailles en story"
+  ]
+ },
+ "pitch": "Une illustratrice que tu suis déjà sur Instagram annonce elle-même, dans une story, que son premier pack sort sur Toile, avec le lien.\nToile est une app de coloriage par numéros (iPhone et Android), sans aucune publicité et sans compte à créer. Le lien ouvre directement sur son univers.\nSa première œuvre est gratuite : tu la colories tout de suite, en facile (~120 grandes cases), moyen ou difficile.\nSon « Pack Atelier » : 10 de ses illustrations originales en style animé, le fond d'écran HD de chaque œuvre, et 1 illustration exclusive à Toile. 2,99 €, achat unique, sans abonnement. Prix de sortie 1,99 € pendant 7 jours.\nSur chaque pack, l'artiste touche autant que Toile (environ 1 € chacun), et c'est affiché dans l'app. Une fois l'œuvre finie, tu l'exportes en image pour ta story, avec son nom.\nUne case impossible à finir ? Tu la signales et elle est corrigée sous 48 h.",
+ "note": "Re-test de l offre : memes 20 acheteurs que founder/panel (seed 621932, cartes P001-P020 du tirage a 100), nouveau pitch."
+}

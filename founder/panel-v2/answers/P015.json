@@ -1,0 +1,13 @@
+{
+  "id": "P015",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "Je suis déjà cette illustratrice et je lui achète parfois un sticker ou un café sur Ko-fi. 1,99 € pour 10 de ses dessins, avec les fonds d'écran, et elle touche environ 1 €, c'est moins cher qu'un sticker. Si la première œuvre gratuite me plaît, je le prends pendant la semaine de lancement, surtout pour la soutenir.",
+  "objection": "Honnêtement, j'ai peur de lâcher au bout de deux dessins parce que je passe déjà mon temps sur mon gacha, et Happy Color est gratuit. J'achète pour l'artiste plus que pour l'app, donc je ne suis pas sûre de prendre le pack d'un autre artiste que je ne connais pas.",
+  "would_change_my_mind": "Si la première œuvre gratuite est pénible à colorier (cases minuscules, bugs) ou ne ressemble pas vraiment à son style, je ne paie pas.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.99,
+  "price_expensive": 3.99,
+  "price_too_expensive": 6
+}

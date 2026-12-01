@@ -1,0 +1,13 @@
+{
+  "id": "P012",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Moi le coloriage c'est sur papier, avec mes crayons, et j'ai déjà un livre qui traîne à la maison que je n'ai pas fini. Le coloriage gratuit du jour me suffirait largement pour essayer, je ne vois pas pourquoi je paierais en plus.",
+  "objection": "15 coloriages de 5 à 10 minutes, je les finis en deux soirs. Pour 2,99 € ça me fait une heure et demie d'occupation, alors qu'un livre en grande surface me dure des semaines.",
+  "would_change_my_mind": "Que le coloriage gratuit du jour me plaise assez pour que j'en prenne l'habitude le soir, et qu'un pack ait bien plus de 15 dessins pour le même prix.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1,
+  "price_expensive": 2.5,
+  "price_too_expensive": 4
+}

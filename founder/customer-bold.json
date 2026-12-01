@@ -1,0 +1,35 @@
+{
+  "business": "PinchColor, app de coloriage par numéros sans pub, style Bold & Easy (gros traits, grandes cases)",
+  "target": "Adultes francophones de 25 à 60 ans qui cherchent une activité calme sur téléphone pour décompresser (revenus annuels exprimés en euros)",
+  "where": "France, Belgique, Suisse romande, Québec ; sur smartphone",
+  "age": [25, 60],
+  "segments": [
+    {"name": "Jeune actif·ve", "share": 0.35, "income": [22000, 38000]},
+    {"name": "Parent occupé·e", "share": 0.40, "income": [28000, 55000]},
+    {"name": "Quinquagénaire", "share": 0.25, "income": [25000, 50000]}
+  ],
+  "behaviours": [
+    {"name": "Habitué·e des apps gratuites", "share": 0.25, "how": "Joue déjà à Happy Color ou une app équivalente avec pub, n'a jamais payé."},
+    {"name": "Anti-stress du soir", "share": 0.20, "how": "Cherche un rituel calme pour décrocher avant de dormir, sans réfléchir."},
+    {"name": "Allergique à la pub", "share": 0.15, "how": "Désinstalle dès qu'une pub interrompt, prête à payer pour la tranquillité."},
+    {"name": "Chasseur·se de bons plans", "share": 0.10, "how": "Compare les prix, n'achète que si le rapport quantité/prix est évident."},
+    {"name": "Fatigue des abonnements", "share": 0.10, "how": "Refuse tout nouvel abonnement, préfère payer une fois."},
+    {"name": "Loisirs créatifs papier", "share": 0.10, "how": "Achète des livres de coloriage pour adultes en librairie ou en grande surface."},
+    {"name": "Vue fatiguée", "share": 0.10, "how": "Trouve les petites cases des apps pénibles, zoome sans arrêt."}
+  ],
+  "objections": [
+    "Happy Color est gratuit avec des milliers d'images",
+    "15 coloriages, je les finis en deux soirs",
+    "Trop simple, je vais m'ennuyer vite",
+    "Encore une app qui finira par mettre de la pub",
+    "Des dessins simples, ça fait un peu enfantin",
+    "Je ne paie jamais dans les applis"
+  ],
+  "habits": [
+    "tu colories 10 minutes au lit avant de dormir",
+    "tu attends souvent tes enfants à la sortie d'une activité",
+    "tu prends les transports en commun tous les jours",
+    "tu regardes une série le soir en faisant autre chose sur ton téléphone",
+    "tu as un livre de coloriage pour adultes qui traîne à la maison"
+  ]
+}

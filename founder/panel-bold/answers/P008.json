@@ -1,0 +1,13 @@
+{
+  "id": "P008",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "habit",
+  "reason": "Je colorie 10 minutes au lit et un coloriage gratuit par jour, ça me suffit largement. Je ne paie jamais dans les applis. Je supporte déjà la pub sur Happy Color, alors l'argument « sans pub » ne me fera pas sortir ma carte.",
+  "objection": "Pourquoi payer 2,99 € alors que j'ai déjà des centaines de coloriages gratuits ailleurs ? Et 70 cases, j'ai peur que ce soit trop simple et que je m'en lasse vite.",
+  "would_change_my_mind": "Que le coloriage gratuit du jour ne me suffise plus et qu'un pack ait un thème que j'adore vraiment, à moins de 1 € pour essayer.",
+  "price_too_cheap": 0.3,
+  "price_cheap": 0.99,
+  "price_expensive": 1.99,
+  "price_too_expensive": 2.99
+}

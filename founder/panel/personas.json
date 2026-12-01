@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Mei",
+  "age": 18,
+  "segment": "Jeune actif·ve",
+  "income": 21000,
+  "behaviour": "Fan d'artistes",
+  "behaviour_how": "Suit des illustrateurs sur Instagram et TikTok, achète parfois un print, un sticker ou soutient sur Ko-fi.",
+  "objection": "Je préfère soutenir un artiste directement, en achetant un print",
+  "habit": "tu scrolles TikTok et Instagram avant de dormir"
+ },
+ {
+  "id": "P002",
+  "name": "Kai",
+  "age": 22,
+  "segment": "Actif·ve installé·e",
+  "income": 56000,
+  "behaviour": "Fatigue des abonnements",
+  "behaviour_how": "Paie déjà Crunchyroll, Spotify ou Netflix et refuse tout nouvel abonnement, préfère payer une fois.",
+  "objection": "Happy Color et les autres sont gratuits, pourquoi payer ?",
+  "habit": "tu joues déjà à un gacha ou à un jeu mobile gratuit"
+ },
+ {
+  "id": "P003",
+  "name": "Luca",
+  "age": 35,
+  "segment": "Étudiant·e ou alternant·e",
+  "income": 18000,
+  "behaviour": "Fatigue des abonnements",
+  "behaviour_how": "Paie déjà Crunchyroll, Spotify ou Netflix et refuse tout nouvel abonnement, préfère payer une fois.",
+  "objection": "Sur un petit écran, les cases minuscules c'est pénible",
+  "habit": "tu partages tes dessins ou tes trouvailles en story"
+ },
+ {
+  "id": "P004",
+  "name": "Raj",
+  "age": 22,
+  "segment": "Étudiant·e ou alternant·e",
+  "income": 12000,
+  "behaviour": "Fatigue des abonnements",
+  "behaviour_how": "Paie déjà Crunchyroll, Spotify ou Netflix et refuse tout nouvel abonnement, préfère payer une fois.",
+  "objection": "Je vais m'en lasser au bout de deux jours",
+  "habit": "tu vas à Japan Expo ou à une convention une fois par an"
+ },
+ {
+  "id": "P005",
+  "name": "Pablo",
+  "age": 30,
+  "segment": "Actif·ve installé·e",
+  "income": 59000,
+  "behaviour": "Joueur·se gratuit pur",
+  "behaviour_how": "Télécharge beaucoup d'apps gratuites, supporte la pub, n'a jamais fait d'achat intégré ou presque.",
+  "objection": "Je ne connais pas ces artistes, mes persos préférés ne sont pas dedans",
+  "habit": "tu vas à Japan Expo ou à une convention une fois par an"
+ },
+ {
+  "id": "P006",
+  "name": "Ben",
+  "age": 19,
+  "segment": "Actif·ve installé·e",
+  "income": 56000,
+  "behaviour": "Joueur·se gratuit pur",
+  "behaviour_how": "Télécharge beaucoup d'apps gratuites, supporte la pub, n'a jamais fait d'achat intégré ou presque.",
+  "objection": "Je ne connais pas ces artistes, mes persos préférés ne sont pas dedans",
+  "habit": "tu joues déjà à un gacha ou à un jeu mobile gratuit"
+ },
+ {
+  "id": "P007",
+  "name": "Rafael",
+  "age": 18,
+  "segment": "Jeune actif·ve",
+  "income": 25000,
+  "behaviour": "Détente du soir",
+  "behaviour_how": "Cherche une activité calme sur téléphone avant de dormir ou dans les transports, sans prise de tête.",
+  "objection": "Je ne connais pas ces artistes, mes persos préférés ne sont pas dedans",
+  "habit": "tu scrolles TikTok et Instagram avant de dormir"
+ },
+ {
+  "id": "P008",
+  "name": "Leah",
+  "age": 34,
+  "segment": "Jeune actif·ve",
+  "income": 22000,
+  "behaviour": "Chasseur·se de bons plans",
+  "behaviour_how": "Attend les promos, compare, ne paie que si le rapport quantité/prix est évident.",
+  "objection": "Je vais m'en lasser au bout de deux jours",
+  "habit": "tu partages tes dessins ou tes trouvailles en story"
+ },
+ {
+  "id": "P009",
+  "name": "Nadia",
+  "age": 24,
+  "segment": "Jeune actif·ve",
+  "income": 32000,
+  "behaviour": "Détente du soir",
+  "behaviour_how": "Cherche une activité calme sur téléphone avant de dormir ou dans les transports, sans prise de tête.",
+  "objection": "Je vais m'en lasser au bout de deux jours",
+  "habit": "tu vas à Japan Expo ou à une convention une fois par an"
+ },
+ {
+  "id": "P010",
+  "name": "Mira",
+  "age": 33,
+  "segment": "Étudiant·e ou alternant·e",
+  "income": 17000,
+  "behaviour": "Joueur·se gratuit pur",
+  "behaviour_how": "Télécharge beaucoup d'apps gratuites, supporte la pub, n'a jamais fait d'achat intégré ou presque.",
+  "objection": "Sur un petit écran, les cases minuscules c'est pénible",
+  "habit": "tu prends le métro ou le RER une heure par jour"
+ },
+ {
+  "id": "P011",
+  "name": "Sana",
+  "age": 29,
+  "segment": "Jeune actif·ve",
+  "income": 20000,
+  "behaviour": "Chasseur·se de bons plans",
+  "behaviour_how": "Attend les promos, compare, ne paie que si le rapport quantité/prix est évident.",
+  "objection": "Je ne connais pas ces artistes, mes persos préférés ne sont pas dedans",
+  "habit": "tu joues déjà à un gacha ou à un jeu mobile gratuit"
+ },
+ {
+  "id": "P012",
+  "name": "Levi",
+  "age": 27,
+  "segment": "Étudiant·e ou alternant·e",
+  "income": 9000,
+  "behaviour": "Joueur·se gratuit pur",
+  "behaviour_how": "Télécharge beaucoup d'apps gratuites, supporte la pub, n'a jamais fait d'achat intégré ou presque.",
+  "objection": "Je préfère soutenir un artiste directement, en achetant un print",
+  "habit": "tu prends le métro ou le RER une heure par jour"
+ },
+ {
+  "id": "P013",
+  "name": "Ravi",
+  "age": 20,
+  "segment": "Étudiant·e ou alternant·e",
+  "income": 16000,
+  "behaviour": "Fan d'artistes",
+  "behaviour_how": "Suit des illustrateurs sur Instagram et TikTok, achète parfois un print, un sticker ou soutient sur Ko-fi.",
+  "objection": "Sur un petit écran, les cases minuscules c'est pénible",
+  "habit": "tu regardes un épisode d'animé presque tous les soirs"
+ },
+ {
+  "id": "P014",
+  "name": "Theo",
+  "age": 23,
+  "segment": "Jeune actif·ve",
+  "income": 25000,
+  "behaviour": "Fan d'artistes",
+  "behaviour_how": "Suit des illustrateurs sur Instagram et TikTok, achète parfois un print, un sticker ou soutient sur Ko-fi.",
+  "objection": "Encore une app qui finira par me harceler pour payer",
+  "habit": "tu prends le métro ou le RER une heure par jour"
+ },
+ {
+  "id": "P015",
+  "name": "Sofia",
+  "age": 18,
+  "segment": "Jeune actif·ve",
+  "income": 29000,
+  "behaviour": "Fan d'artistes",
+  "behaviour_how": "Suit des illustrateurs sur Instagram et TikTok, achète parfois un print, un sticker ou soutient sur Ko-fi.",
+  "objection": "Happy Color et les autres sont gratuits, pourquoi payer ?",
+  "habit": "tu joues déjà à un gacha ou à un jeu mobile gratuit"
+ },
+ {
+  "id": "P016",
+  "name": "Chloe",
+  "age": 32,
+  "segment": "Jeune actif·ve",
+  "income": 29000,
+  "behaviour": "Joueur·se gratuit pur",
+  "behaviour_how": "Télécharge beaucoup d'apps gratuites, supporte la pub, n'a jamais fait d'achat intégré ou presque.",
+  "objection": "Je préfère soutenir un artiste directement, en achetant un print",
+  "habit": "tu regardes un épisode d'animé presque tous les soirs"
+ },
+ {
+  "id": "P017",
+  "name": "Seth",
+  "age": 34,
+  "segment": "Étudiant·e ou alternant·e",
+  "income": 5000,
+  "behaviour": "Fan d'artistes",
+  "behaviour_how": "Suit des illustrateurs sur Instagram et TikTok, achète parfois un print, un sticker ou soutient sur Ko-fi.",
+  "objection": "Sur un petit écran, les cases minuscules c'est pénible",
+  "habit": "tu regardes un épisode d'animé presque tous les soirs"
+ },
+ {
+  "id": "P018",
+  "name": "Nia",
+  "age": 24,
+  "segment": "Jeune actif·ve",
+  "income": 25000,
+  "behaviour": "Fan d'artistes",
+  "behaviour_how": "Suit des illustrateurs sur Instagram et TikTok, achète parfois un print, un sticker ou soutient sur Ko-fi.",
+  "objection": "Happy Color et les autres sont gratuits, pourquoi payer ?",
+  "habit": "tu vas à Japan Expo ou à une convention une fois par an"
+ },
+ {
+  "id": "P019",
+  "name": "Gabriel",
+  "age": 32,
+  "segment": "Étudiant·e ou alternant·e",
+  "income": 15000,
+  "behaviour": "Fan d'artistes",
+  "behaviour_how": "Suit des illustrateurs sur Instagram et TikTok, achète parfois un print, un sticker ou soutient sur Ko-fi.",
+  "objection": "Je vais m'en lasser au bout de deux jours",
+  "habit": "tu scrolles TikTok et Instagram avant de dormir"
+ },
+ {
+  "id": "P020",
+  "name": "Sam",
+  "age": 31,
+  "segment": "Jeune actif·ve",
+  "income": 35000,
+  "behaviour": "Fan d'artistes",
+  "behaviour_how": "Suit des illustrateurs sur Instagram et TikTok, achète parfois un print, un sticker ou soutient sur Ko-fi.",
+  "objection": "2,99 € pour quelques coloriages, c'est cher pour ce que c'est",
+  "habit": "tu prends le métro ou le RER une heure par jour"
+ }
+]

@@ -1,0 +1,132 @@
+{
+ "business": "Toile, app mobile de coloriage par numéros sans pub, illustrations d'artistes indépendants en style animé",
+ "seed": 621932,
+ "dealt": 20,
+ "answered": 20,
+ "skipped": [],
+ "buys": 0,
+ "passes": 20,
+ "buy_rate": 0.0,
+ "by_segment": [
+  [
+   "Jeune actif·ve",
+   10,
+   0.0
+  ],
+  [
+   "Actif·ve installé·e",
+   3,
+   0.0
+  ],
+  [
+   "Étudiant·e ou alternant·e",
+   7,
+   0.0
+  ]
+ ],
+ "by_behaviour": [
+  [
+   "Fan d'artistes",
+   8,
+   0.0
+  ],
+  [
+   "Fatigue des abonnements",
+   3,
+   0.0
+  ],
+  [
+   "Joueur·se gratuit pur",
+   5,
+   0.0
+  ],
+  [
+   "Détente du soir",
+   2,
+   0.0
+  ],
+  [
+   "Chasseur·se de bons plans",
+   2,
+   0.0
+  ]
+ ],
+ "by_income": [
+  [
+   "$18,000 to $29,000",
+   7,
+   0.0
+  ],
+  [
+   "$29,000 and up",
+   7,
+   0.0
+  ],
+  [
+   "under $18,000",
+   6,
+   0.0
+  ]
+ ],
+ "why_not": [
+  [
+   "need",
+   10,
+   [
+    "Sans pub et sans abonnement, ça me plaît, je l'installerais sûrement. Mais avec un coloriage gratuit par jour plus les estampes, j'ai déjà largement de quoi m'occuper le premier mois, donc je vois pas pourquoi je sortirais 2,99 €.",
+    "Sans pub et sans abonnement, j'aime bien, je la téléchargerais sûrement. Mais avec un coloriage gratuit par jour et les estampes, j'ai déjà largement de quoi faire le premier mois, donc je ne vois pas pourquoi je sortirais 3 € tout de suite avec mon budget d'étudiant."
+   ],
+   [
+    "P002",
+    "P003"
+   ]
+  ],
+  [
+   "habit",
+   9,
+   [
+    "Sans pub et sans abonnement, ça me plaît, je la téléchargerais sûrement. Mais je me connais : je fais le coloriage gratuit du jour pendant deux ou trois jours, puis j'oublie l'app. Je ne vais pas payer un pack avant de savoir si je tiens plus d'une semaine.",
+    "Je télécharge peut-être l'app pour le coloriage gratuit du jour, mais je n'ai jamais payé dans une app et ce n'est pas pour des artistes que je ne connais pas que je vais commencer. Le gratuit quotidien plus les estampes me suffisent largement."
+   ],
+   [
+    "P004",
+    "P005"
+   ]
+  ],
+  [
+   "values",
+   1,
+   [
+    "Je la téléchargerais sûrement pour le coloriage gratuit du jour, mais je ne paierais pas un pack. Quand je veux soutenir un artiste, j'achète un print ou je donne sur Ko-fi, et là au moins tout l'argent va directement à lui."
+   ],
+   [
+    "P001"
+   ]
+  ]
+ ],
+ "why_yes": [],
+ "flip": [
+  "Si un illustrateur que je suis déjà sur Insta ou TikTok sortait un pack et en parlait lui-même, je l'achèterais pour le soutenir.",
+  "Tomber sur un pack d'un artiste que je suis déjà sur Insta ou Twitter et dont j'adore le style. Là je payerais pour le soutenir.",
+  "Tomber sur un artiste que je suis déjà ou dont le style me plaît vraiment, avec un rendu final assez beau pour que je le partage en story. Là, je prendrais son pack, ne serait-ce que pour le soutenir.",
+  "Tomber sur un pack d'un artiste que je suis déjà et que j'adore. Là, je l'achèterais pour le soutenir, même sans être sûr de tout colorier.",
+  "Tomber sur un artiste que je suis déjà, par exemple croisé à Japan Expo, qui fait la promo de son pack. Là, je pourrais l'acheter une fois pour le soutenir.",
+  "Si un artiste que je suis déjà sur Insta ou TikTok sortait un pack, là peut-être que je craquerais une fois pour le soutenir.",
+  "Tomber sur un artiste que je suis déjà sur TikTok ou Insta qui annonce son pack dans l'app : là j'achèterais pour le soutenir.",
+  "Une promo ou un premier pack à 0,99 € d'un artiste que je suis déjà sur Insta, avec un rendu fini assez beau pour le partager en story.",
+  "Tomber sur un pack d'un artiste que je suis déjà sur Insta ou que j'ai croisé à Japan Expo, avec un style qui me plaît vraiment. Là, payer 2,99 € pour le soutenir, je le ferais.",
+  "Tomber sur un artiste que je suis déjà et que j'adore, avec un pack en promo à 0,99 €.",
+  "Une promo de lancement ou un pack à moitié prix d'un artiste que je suis déjà sur Insta ou Twitter, après avoir accroché sur ses dessins gratuits.",
+  "Un artiste que je suis déjà et que j'adore qui sort un pack exclusif, à 0,99 € ou en promo de lancement.",
+  "Qu'un illustrateur que je suis déjà sur Insta ou TikTok sorte un pack et en parle : là je l'achèterais comme j'achète un sticker, pour le soutenir.",
+  "Un pack d'un illustrateur que je suis déjà, annoncé par lui sur ses réseaux. Là j'achète direct, comme un sticker ou un Ko-fi.",
+  "Un pack d'un illustrateur que je suis déjà sur Insta ou TikTok, qui en parle lui-même. Là je l'achèterais comme j'achète un sticker ou un Ko-fi.",
+  "Si une artiste que je suis déjà m'en parlait elle-même, ou si le pack débloquait quelque chose de concret comme un fond d'écran HD ou une réduction sur ses prints.",
+  "Qu'un illustrateur que je suis déjà sur Insta ou TikTok sorte son pack sur Toile et en parle : là je l'achète direct pour le soutenir, comme un sticker.",
+  "Qu'un illustrateur que je suis déjà annonce son pack Toile sur ses réseaux. Là, je l'achèterais direct pour le soutenir, comme un sticker.",
+  "Qu'un illustrateur que je suis déjà sur Instagram ou TikTok sorte un pack dans l'app et en parle. Là, j'achète pour le soutenir.",
+  "Qu'un illustrateur que je suis déjà sur Insta ou TikTok sorte un pack et en parle : là je l'achète direct, comme un sticker ou un Ko-fi."
+ ],
+ "purchases_first_month_per_buyer": null,
+ "price_answers": 20
+}

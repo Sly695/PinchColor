@@ -1,0 +1,13 @@
+{
+  "id": "P006",
+  "buys": false,
+  "purchases_first_month": 0,
+  "reason_code": "need",
+  "reason": "Un coloriage gratuit par jour, c'est déjà assez pour mes trajets en métro, je ne vois pas pourquoi je paierais en plus. Et des gros traits avec 70 cases max, ça fait vraiment coloriage pour enfants.",
+  "objection": "C'est trop simple : 5 à 10 minutes et c'est fini, sans détail ni défi, j'ai peur de m'en lasser en une semaine. Et il y a plein d'apps de coloriage gratuites, même si elles ont des pubs.",
+  "would_change_my_mind": "Des coloriages plus détaillés et plus adultes dans les packs, ou un gros pack à prix réduit avec beaucoup plus de dessins pour le même prix.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1,
+  "price_expensive": 2.5,
+  "price_too_expensive": 4
+}

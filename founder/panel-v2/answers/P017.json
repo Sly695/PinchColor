@@ -1,0 +1,13 @@
+{
+  "id": "P017",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "C'est une illustratrice que je suis déjà, et 1,99 € c'est moins cher qu'un sticker. En plus je sais qu'elle touche à peu près 1 €. Si la première œuvre gratuite en mode facile passe bien sur mon téléphone, je prends le pack pendant la semaine de lancement, surtout pour la soutenir et pour les fonds d'écran.",
+  "objection": "Sur mon petit écran, les cases minuscules c'est pénible. Si le mode facile est trop simple et que le moyen m'oblige à zoomer sans arrêt, je vais lâcher au bout de deux dessins, et le reste du pack ne me servira à rien.",
+  "would_change_my_mind": "Si la première œuvre gratuite est pénible à colorier sur mon téléphone (cases trop petites, numéros illisibles), je n'achète pas.",
+  "price_too_cheap": 0.5,
+  "price_cheap": 1.5,
+  "price_expensive": 3.5,
+  "price_too_expensive": 6
+}

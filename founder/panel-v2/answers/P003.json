@@ -1,0 +1,13 @@
+{
+  "id": "P003",
+  "buys": true,
+  "purchases_first_month": 1,
+  "reason_code": "values",
+  "reason": "C'est une illustratrice que je suis déjà, c'est un achat unique à 1,99 € et je vois qu'elle touche vraiment sa part, donc ça me va mieux qu'un énième abonnement. Mais j'achète seulement si la première œuvre gratuite se colorie bien sur mon téléphone.",
+  "objection": "Sur mon petit écran, si en moyen ou en difficile je passe mon temps à zoomer pour viser des cases minuscules, je laisse tomber après l'œuvre gratuite et je ne paie pas le pack.",
+  "would_change_my_mind": "Si l'œuvre gratuite est pénible à colorier sur mon téléphone (cases trop petites, numéros illisibles), je n'achète pas.",
+  "price_too_cheap": 0.49,
+  "price_cheap": 1.49,
+  "price_expensive": 3.99,
+  "price_too_expensive": 6.99
+}

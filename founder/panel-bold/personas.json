@@ -1,0 +1,222 @@
+[
+ {
+  "id": "P001",
+  "name": "Hana",
+  "age": 41,
+  "segment": "Jeune actif·ve",
+  "income": 34000,
+  "behaviour": "Allergique à la pub",
+  "behaviour_how": "Désinstalle dès qu'une pub interrompt, prête à payer pour la tranquillité.",
+  "objection": "Trop simple, je vais m'ennuyer vite",
+  "habit": "tu as un livre de coloriage pour adultes qui traîne à la maison"
+ },
+ {
+  "id": "P002",
+  "name": "Darius",
+  "age": 58,
+  "segment": "Parent occupé·e",
+  "income": 34000,
+  "behaviour": "Chasseur·se de bons plans",
+  "behaviour_how": "Compare les prix, n'achète que si le rapport quantité/prix est évident.",
+  "objection": "Happy Color est gratuit avec des milliers d'images",
+  "habit": "tu attends souvent tes enfants à la sortie d'une activité"
+ },
+ {
+  "id": "P003",
+  "name": "Mateo",
+  "age": 56,
+  "segment": "Jeune actif·ve",
+  "income": 28000,
+  "behaviour": "Anti-stress du soir",
+  "behaviour_how": "Cherche un rituel calme pour décrocher avant de dormir, sans réfléchir.",
+  "objection": "Trop simple, je vais m'ennuyer vite",
+  "habit": "tu regardes une série le soir en faisant autre chose sur ton téléphone"
+ },
+ {
+  "id": "P004",
+  "name": "Ben",
+  "age": 52,
+  "segment": "Jeune actif·ve",
+  "income": 26000,
+  "behaviour": "Fatigue des abonnements",
+  "behaviour_how": "Refuse tout nouvel abonnement, préfère payer une fois.",
+  "objection": "Encore une app qui finira par mettre de la pub",
+  "habit": "tu prends les transports en commun tous les jours"
+ },
+ {
+  "id": "P005",
+  "name": "Ravi",
+  "age": 29,
+  "segment": "Parent occupé·e",
+  "income": 36000,
+  "behaviour": "Habitué·e des apps gratuites",
+  "behaviour_how": "Joue déjà à Happy Color ou une app équivalente avec pub, n'a jamais payé.",
+  "objection": "15 coloriages, je les finis en deux soirs",
+  "habit": "tu attends souvent tes enfants à la sortie d'une activité"
+ },
+ {
+  "id": "P006",
+  "name": "Tariq",
+  "age": 38,
+  "segment": "Jeune actif·ve",
+  "income": 27000,
+  "behaviour": "Chasseur·se de bons plans",
+  "behaviour_how": "Compare les prix, n'achète que si le rapport quantité/prix est évident.",
+  "objection": "Des dessins simples, ça fait un peu enfantin",
+  "habit": "tu prends les transports en commun tous les jours"
+ },
+ {
+  "id": "P007",
+  "name": "Emma",
+  "age": 43,
+  "segment": "Parent occupé·e",
+  "income": 46000,
+  "behaviour": "Allergique à la pub",
+  "behaviour_how": "Désinstalle dès qu'une pub interrompt, prête à payer pour la tranquillité.",
+  "objection": "Je ne paie jamais dans les applis",
+  "habit": "tu as un livre de coloriage pour adultes qui traîne à la maison"
+ },
+ {
+  "id": "P008",
+  "name": "Aisha",
+  "age": 35,
+  "segment": "Jeune actif·ve",
+  "income": 23000,
+  "behaviour": "Habitué·e des apps gratuites",
+  "behaviour_how": "Joue déjà à Happy Color ou une app équivalente avec pub, n'a jamais payé.",
+  "objection": "Je ne paie jamais dans les applis",
+  "habit": "tu colories 10 minutes au lit avant de dormir"
+ },
+ {
+  "id": "P009",
+  "name": "Freya",
+  "age": 57,
+  "segment": "Quinquagénaire",
+  "income": 43000,
+  "behaviour": "Anti-stress du soir",
+  "behaviour_how": "Cherche un rituel calme pour décrocher avant de dormir, sans réfléchir.",
+  "objection": "Trop simple, je vais m'ennuyer vite",
+  "habit": "tu attends souvent tes enfants à la sortie d'une activité"
+ },
+ {
+  "id": "P010",
+  "name": "Ines",
+  "age": 41,
+  "segment": "Parent occupé·e",
+  "income": 36000,
+  "behaviour": "Habitué·e des apps gratuites",
+  "behaviour_how": "Joue déjà à Happy Color ou une app équivalente avec pub, n'a jamais payé.",
+  "objection": "Happy Color est gratuit avec des milliers d'images",
+  "habit": "tu prends les transports en commun tous les jours"
+ },
+ {
+  "id": "P011",
+  "name": "Sana",
+  "age": 32,
+  "segment": "Jeune actif·ve",
+  "income": 38000,
+  "behaviour": "Habitué·e des apps gratuites",
+  "behaviour_how": "Joue déjà à Happy Color ou une app équivalente avec pub, n'a jamais payé.",
+  "objection": "Je ne paie jamais dans les applis",
+  "habit": "tu as un livre de coloriage pour adultes qui traîne à la maison"
+ },
+ {
+  "id": "P012",
+  "name": "Andre",
+  "age": 45,
+  "segment": "Quinquagénaire",
+  "income": 43000,
+  "behaviour": "Loisirs créatifs papier",
+  "behaviour_how": "Achète des livres de coloriage pour adultes en librairie ou en grande surface.",
+  "objection": "15 coloriages, je les finis en deux soirs",
+  "habit": "tu as un livre de coloriage pour adultes qui traîne à la maison"
+ },
+ {
+  "id": "P013",
+  "name": "Iris",
+  "age": 56,
+  "segment": "Parent occupé·e",
+  "income": 40000,
+  "behaviour": "Vue fatiguée",
+  "behaviour_how": "Trouve les petites cases des apps pénibles, zoome sans arrêt.",
+  "objection": "Trop simple, je vais m'ennuyer vite",
+  "habit": "tu attends souvent tes enfants à la sortie d'une activité"
+ },
+ {
+  "id": "P014",
+  "name": "Poppy",
+  "age": 58,
+  "segment": "Parent occupé·e",
+  "income": 31000,
+  "behaviour": "Anti-stress du soir",
+  "behaviour_how": "Cherche un rituel calme pour décrocher avant de dormir, sans réfléchir.",
+  "objection": "Happy Color est gratuit avec des milliers d'images",
+  "habit": "tu attends souvent tes enfants à la sortie d'une activité"
+ },
+ {
+  "id": "P015",
+  "name": "Declan",
+  "age": 43,
+  "segment": "Parent occupé·e",
+  "income": 48000,
+  "behaviour": "Vue fatiguée",
+  "behaviour_how": "Trouve les petites cases des apps pénibles, zoome sans arrêt.",
+  "objection": "Je ne paie jamais dans les applis",
+  "habit": "tu attends souvent tes enfants à la sortie d'une activité"
+ },
+ {
+  "id": "P016",
+  "name": "Marcus",
+  "age": 50,
+  "segment": "Parent occupé·e",
+  "income": 55000,
+  "behaviour": "Habitué·e des apps gratuites",
+  "behaviour_how": "Joue déjà à Happy Color ou une app équivalente avec pub, n'a jamais payé.",
+  "objection": "Je ne paie jamais dans les applis",
+  "habit": "tu prends les transports en commun tous les jours"
+ },
+ {
+  "id": "P017",
+  "name": "Seth",
+  "age": 57,
+  "segment": "Quinquagénaire",
+  "income": 43000,
+  "behaviour": "Anti-stress du soir",
+  "behaviour_how": "Cherche un rituel calme pour décrocher avant de dormir, sans réfléchir.",
+  "objection": "15 coloriages, je les finis en deux soirs",
+  "habit": "tu colories 10 minutes au lit avant de dormir"
+ },
+ {
+  "id": "P018",
+  "name": "Diego",
+  "age": 42,
+  "segment": "Quinquagénaire",
+  "income": 46000,
+  "behaviour": "Loisirs créatifs papier",
+  "behaviour_how": "Achète des livres de coloriage pour adultes en librairie ou en grande surface.",
+  "objection": "Des dessins simples, ça fait un peu enfantin",
+  "habit": "tu colories 10 minutes au lit avant de dormir"
+ },
+ {
+  "id": "P019",
+  "name": "Emil",
+  "age": 45,
+  "segment": "Jeune actif·ve",
+  "income": 33000,
+  "behaviour": "Fatigue des abonnements",
+  "behaviour_how": "Refuse tout nouvel abonnement, préfère payer une fois.",
+  "objection": "Je ne paie jamais dans les applis",
+  "habit": "tu attends souvent tes enfants à la sortie d'une activité"
+ },
+ {
+  "id": "P020",
+  "name": "Anya",
+  "age": 56,
+  "segment": "Quinquagénaire",
+  "income": 35000,
+  "behaviour": "Allergique à la pub",
+  "behaviour_how": "Désinstalle dès qu'une pub interrompt, prête à payer pour la tranquillité.",
+  "objection": "Je ne paie jamais dans les applis",
+  "habit": "tu prends les transports en commun tous les jours"
+ }
+]

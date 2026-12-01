@@ -1,0 +1,62 @@
+[
+ {
+  "id": "mondrian",
+  "title": "Composition with Red, Yellow, and Blue",
+  "artist": "Piet Mondrian",
+  "date": "1927",
+  "page": "https://clevelandart.org/art/1967.215",
+  "file": "src/cma-143278-mondrian-composition-with-red-yellow-and-blue.jpg",
+  "source": "Cleveland Museum of Art",
+  "license": "CC0"
+ },
+ {
+  "id": "dow-dragon",
+  "title": "Dragon and Orchard",
+  "artist": "Arthur Wesley Dow",
+  "date": "c. 1908",
+  "page": "https://clevelandart.org/art/2000.1",
+  "file": "src/cma-161383-dow-dragon-and-orchard.jpg",
+  "source": "Cleveland Museum of Art",
+  "license": "CC0"
+ },
+ {
+  "id": "dow-barque",
+  "title": "The Derelict, or the Lost Boat",
+  "artist": "Arthur Wesley Dow",
+  "date": "1916",
+  "page": "https://clevelandart.org/art/2018.1070",
+  "file": "src/cma-74859-dow-the-derelict-or-the-lost-boat.jpg",
+  "source": "Cleveland Museum of Art",
+  "license": "CC0"
+ },
+ {
+  "id": "dow-route",
+  "title": "The Long Road or Argilla Road",
+  "artist": "Arthur Wesley Dow",
+  "date": "c. 1898",
+  "page": "https://clevelandart.org/art/2016.1",
+  "file": "src/cma-86501-dow-the-long-road-or-argilla-road.jpg",
+  "source": "Cleveland Museum of Art",
+  "license": "CC0"
+ },
+ {
+  "id": "yoshida-enfant",
+  "title": "Child",
+  "artist": "Hiroshi Yoshida",
+  "date": "1927",
+  "page": "https://clevelandart.org/art/1930.96",
+  "file": "src/cma-112468-yoshida-child.jpg",
+  "source": "Cleveland Museum of Art",
+  "license": "CC0"
+ },
+ {
+  "id": "yoshida-chikugo",
+  "title": "Evening on the Chikugo River",
+  "artist": "Hiroshi Yoshida",
+  "date": "1927",
+  "page": "https://clevelandart.org/art/1930.95",
+  "file": "src/cma-112467-yoshida-evening-on-the-chikugo-river.jpg",
+  "source": "Cleveland Museum of Art",
+  "license": "CC0"
+ }
+]
