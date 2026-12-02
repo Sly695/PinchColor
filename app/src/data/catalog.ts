@@ -28,7 +28,7 @@ import vaguesD from './artworks/vagues-detail.json';
 import arabesques from './artworks/arabesques.json';
 import arabesquesD from './artworks/arabesques-detail.json';
 
-// La collection Bold & Easy de PinchColor (scripts/make_bold.py) : chaque œuvre en version
+// La collection Bold & Easy de InkyColor (scripts/make_bold.py) : chaque œuvre en version
 // Bold & Easy (gros trait, grandes cases) et en version détaillée (accès à vie).
 
 export const LEVEL_LABEL: Record<Level, string> = { facile: 'Facile', moyen: 'Moyen', difficile: 'Difficile' };
@@ -45,8 +45,8 @@ export const THEMES: { key: Theme; label: string; description: string }[] = [
 ];
 
 const ATELIER = {
-  name: 'Atelier PinchColor',
-  bio: 'Des illustrations originales dessinées pour PinchColor, en gros traits et grandes cases : faciles à toucher du doigt, faites pour se détendre.',
+  name: 'Atelier InkyColor',
+  bio: 'Des illustrations originales dessinées pour InkyColor, en gros traits et grandes cases : faciles à toucher du doigt, faites pour se détendre.',
 };
 
 function bold(
@@ -69,7 +69,7 @@ function bold(
     lineart,
     detailLineart,
     free,
-    credit: 'Création originale PinchColor',
+    credit: 'Création originale InkyColor',
   };
 }
 
@@ -78,7 +78,7 @@ export const CATALOG: Artwork[] = [
     require('../../assets/artworks/lecture-lines.png'), require('../../assets/artworks/lecture-detail-lines.png'), true),
   bold('serre', 'La serre', ['nature', 'cosy'], serre, serreD,
     require('../../assets/artworks/serre-lines.png'), require('../../assets/artworks/serre-detail-lines.png')),
-  bold('sieste', 'La sieste', ['animaux', 'cosy'], sieste, siesteD,
+  bold('sieste', 'La sieste', ['cosy', 'animaux'], sieste, siesteD,
     require('../../assets/artworks/sieste-lines.png'), require('../../assets/artworks/sieste-detail-lines.png')),
   bold('cuisine', 'La cuisine gourmande', ['cosy'], cuisine, cuisineD,
     require('../../assets/artworks/cuisine-lines.png'), require('../../assets/artworks/cuisine-detail-lines.png')),

@@ -48,7 +48,7 @@ export default function UnlockScreen() {
       )}
 
       <Sticker label="Accès à vie" color={pastel.butter} tilt={-3} style={{ alignSelf: 'center', marginTop: 4 }} />
-      <OutlineText size={34} fill={pastel.peach}>Tout PinchColor</OutlineText>
+      <OutlineText size={34} fill={pastel.peach}>Tout InkyColor</OutlineText>
       <Text style={styles.subtitle}>pour toujours, en une seule fois</Text>
 
       <View style={styles.points}>

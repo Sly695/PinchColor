@@ -20,7 +20,7 @@ const FADE_MS = 450;
 
 /**
  * Écran de démarrage plein écran : cartes « bold & easy » de nos œuvres en cours
- * de coloriage (générées par scripts/make_splash.py), avec « PinchColor » au centre.
+ * de coloriage (générées par scripts/make_splash.py), avec « InkyColor » au centre.
  * Il zoome doucement puis s'efface. Un tap le passe.
  */
 export function SplashIntro() {

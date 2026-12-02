@@ -7,7 +7,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { ArtworkCard, openArtwork } from '../../components/ArtworkCard';
 import { ArtworkView } from '../../components/ArtworkView';
 import { BoldButton, Doodle, OutlineText, PressBox, riseIn, Sticker } from '../../components/ui';
-import { artworksOf, dailyArtwork, LIFETIME_PRICE, THEMES } from '../../data/catalog';
+import { artworksOf, CATALOG, dailyArtwork, LIFETIME_PRICE, THEMES } from '../../data/catalog';
 import type { Artwork, Theme } from '../../data/types';
 import { useUnlocked } from '../../lib/access';
 import { feelSelect } from '../../lib/feel';
@@ -31,8 +31,17 @@ export default function CatalogScreen() {
   const dailyDone = !!dailyProgress?.done;
   const dailyStarted = !dailyDone && (dailyProgress?.count ?? 0) > 0;
 
-  const themes = THEMES.filter((t) => artworksOf(t.key).length > 0);
-  const shown = filter === 'all' ? themes : themes.filter((t) => t.key === filter);
+  // une œuvre terminée (quelle que soit sa version) quitte le catalogue : elle est dans Ma galerie
+  const isDone = (a: Artwork) => !!(progress[a.id]?.easy?.done || progress[a.id]?.detail?.done);
+  const toColor = (t: Theme) => artworksOf(t).filter((a) => !isDone(a));
+  const nDone = CATALOG.filter(isDone).length;
+  const themes = THEMES.filter((t) => toColor(t.key).length > 0);
+  // thème filtré vidé (sa dernière œuvre vient d'être terminée) : retour à « Tous »
+  const active = themes.some((t) => t.key === filter) ? filter : 'all';
+  // « Tous » : chaque œuvre une seule fois, dans son thème principal (le premier de sa liste) ;
+  // un filtre de thème montre toutes ses œuvres, même celles dont c'est le thème secondaire
+  const listFor = (t: Theme) => (active === 'all' ? toColor(t).filter((a) => a.themes[0] === t) : toColor(t));
+  const shown = (active === 'all' ? themes : themes.filter((t) => t.key === active)).filter((t) => listFor(t.key).length > 0);
 
   return (
     <ScrollView contentContainerStyle={{ paddingTop: insets.top + 18, paddingBottom: 32 }}>
@@ -41,7 +50,7 @@ export default function CatalogScreen() {
         <Doodle name="sparkles" size={22} rotate={-12} style={{ position: 'absolute', left: PAD - 4, top: -4 }} />
         <Doodle name="heart" size={16} rotate={14} color={colors.accent} style={{ position: 'absolute', right: PAD + 8, top: 6 }} />
         <Doodle name="flower-outline" size={20} rotate={8} style={{ position: 'absolute', right: PAD + 34, top: 44 }} />
-        <OutlineText size={44}>PinchColor</OutlineText>
+        <OutlineText size={44}>InkyColor</OutlineText>
         <Text style={styles.tagline}>Coloriages par numéros, tout en douceur · sans pub</Text>
       </View>
 
@@ -74,7 +83,7 @@ export default function CatalogScreen() {
               <Ionicons name="infinite" size={24} color={colors.ink} />
             </View>
             <View style={{ flex: 1 }}>
-              <Text style={styles.lifetimeTitle}>Tout PinchColor, pour toujours</Text>
+              <Text style={styles.lifetimeTitle}>Tout InkyColor, pour toujours</Text>
               <Text style={styles.lifetimeText}>Tout le catalogue + les versions détaillées · {LIFETIME_PRICE}, une fois</Text>
             </View>
             <Ionicons name="chevron-forward" size={22} color={colors.ink} />
@@ -84,22 +93,39 @@ export default function CatalogScreen() {
 
       {/* Filtres par thème : chaque thème a son pastel */}
       <ScrollView horizontal showsHorizontalScrollIndicator={false} contentContainerStyle={styles.chips}>
-        <Chip label="Tous" color={pastel.sky} active={filter === 'all'} onPress={() => setFilter('all')} />
+        <Chip label="Tous" color={pastel.sky} active={active === 'all'} onPress={() => setFilter('all')} />
         {themes.map((t) => (
-          <Chip key={t.key} label={t.label} color={themeColor[t.key]} active={filter === t.key} onPress={() => setFilter(t.key)} />
+          <Chip key={t.key} label={t.label} color={themeColor[t.key]} active={active === t.key} onPress={() => setFilter(t.key)} />
         ))}
       </ScrollView>
+
+      {nDone > 0 && (
+        <Pressable onPress={() => router.navigate('/mine')} style={styles.doneLink} accessibilityRole="link">
+          <Ionicons name="images-outline" size={18} color={colors.ink} />
+          <Text style={styles.doneText}>
+            {nDone} œuvre{nDone > 1 ? 's' : ''} terminée{nDone > 1 ? 's' : ''} · dans Ma galerie
+          </Text>
+          <Ionicons name="chevron-forward" size={16} color={colors.ink} />
+        </Pressable>
+      )}
+
+      {themes.length === 0 && (
+        <View style={styles.block}>
+          <Text style={styles.sectionTitle}>Tout est colorié !</Text>
+          <Text style={styles.description}>Bravo : retrouve toutes tes œuvres dans Ma galerie.</Text>
+        </View>
+      )}
 
       {shown.map((t) => (
         <View key={t.key} style={styles.section}>
           <View style={styles.sectionHead}>
             <View style={[styles.sectionDot, { backgroundColor: themeColor[t.key] }]} />
             <Text style={styles.sectionTitle}>{t.label}</Text>
-            <Text style={styles.count}>{artworksOf(t.key).length}</Text>
+            <Text style={styles.count}>{listFor(t.key).length}</Text>
           </View>
           <Text style={styles.description}>{t.description}</Text>
           <View style={styles.grid}>
-            {artworksOf(t.key).map((a, i) => (
+            {listFor(t.key).map((a, i) => (
               <Animated.View key={a.id} entering={riseIn(40 * i, 350)}>
                 <ArtworkCard
                   artwork={a}
@@ -193,5 +219,7 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
   },
   description: { fontFamily: fonts.body, fontSize: 14, color: colors.muted, marginTop: 2 },
+  doneLink: { flexDirection: 'row', alignItems: 'center', gap: 6, marginHorizontal: PAD, marginTop: 14, minHeight: 44 },
+  doneText: { fontFamily: fonts.bodyMedium, fontSize: 14, color: colors.ink, textDecorationLine: 'underline' },
   grid: { flexDirection: 'row', flexWrap: 'wrap', gap: GAP, marginTop: 14 },
 });

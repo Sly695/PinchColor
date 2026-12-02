@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "PinchColor",
-    "slug": "pinchcolor",
+    "name": "InkyColor",
+    "slug": "inkycolor",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -47,6 +47,6 @@
       "expo-audio",
       "expo-font"
     ],
-    "scheme": "pinchcolor"
+    "scheme": "inkycolor"
   }
 }
